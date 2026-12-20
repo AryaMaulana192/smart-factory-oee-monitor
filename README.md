@@ -8,6 +8,8 @@ Dari data itu dihitung skor OEE-nya.
 Datanya belum dari mesin beneran ya, masih simulasi pakai script python
 yang ngirim data tiap 5 detik, pura-puranya jadi sensor.
 
+![dashboard monitoring OEE](docs/dashboard.png)
+
 ## isinya apa aja
 
 - dashboard buat lihat OEE keseluruhan sama per mesin, update sendiri tiap 5 detik
@@ -38,7 +40,7 @@ bikin dulu database namanya `smart_factory_oee`, habis itu isi bagian ini:
 
 ```env
 DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
+DB_HOST=localhost
 DB_PORT=3306
 DB_DATABASE=smart_factory_oee
 DB_USERNAME=root
